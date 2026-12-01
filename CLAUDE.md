@@ -39,6 +39,10 @@ videos.html and travel.html; do not remove it.
   when copying a page, so Google doesn't treat pages as duplicates.
 - The header, footer and blue jagged banner are the same on every page. Change
   one, change them all.
+- The blue banner is the same height as the home page's on screens 1024px and
+  wider: every page except index.html has `class="jsa-hero"` on the banner's
+  `<section>` and the "Banner: same size as the home page" CSS block. Copy both
+  into any new page.
 - Square-bracket text such as `[Dish and place]` is a placeholder waiting for
   real words.
 - New blog posts: copy blog-nafplio.html, then add a card for it on travel.html.
