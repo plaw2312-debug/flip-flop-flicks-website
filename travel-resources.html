@@ -44,6 +44,23 @@ img{max-width:100%}
 }
 .paper-banner{position:absolute;inset:0 0 24px 0;border-style:solid;border-width:70px 60px;border-image:url('images/66d79fd1bbba2666c4d483e2ac97fa63.webp') 150 130 fill / 70px 60px stretch}
 @media (max-width: 640px){.paper-banner{border-width:40px 22px;border-image-width:40px 22px}}
+/* Banner: same size as the home page on screens 1024px and wider */
+@media (min-width: 1024px){
+.jsa-hero{height:506px;padding:24px 0 56px !important;display:flex;flex-direction:column;justify-content:center}
+.jsa-hero>.paper-banner{inset:0 0 24px 0 !important}
+.jsa-hero>div:not([aria-hidden]){width:100%;flex-wrap:nowrap !important;padding-top:16px !important;padding-bottom:16px !important}
+.jsa-hero h1{font-size:34px !important;line-height:1.1 !important;margin-bottom:14px !important}
+.jsa-hero p[style*="font-size: 17px"],.jsa-hero p[style*="font-size: 18px"],.jsa-hero p[style*="font-size: 19px"],.jsa-hero p[style*="font-size: 20px"]{font-size:16px !important;line-height:1.5 !important}
+.jsa-hero p[style*="font-size: 26px"],.jsa-hero p[style*="font-size: 28px"],.jsa-hero p[style*="font-size: 30px"]{font-size:24px !important}
+.jsa-hero figure{flex:0 1 400px !important;max-width:400px;margin-right:28px !important;padding-bottom:16px !important}
+.jsa-hero img{max-height:250px;object-fit:cover}
+.jsa-hero img[style*="height: 100%"]{max-height:none}
+.jsa-hero figcaption{font-size:20px !important;line-height:1.2 !important;margin-top:6px !important}
+.jsa-hero div[style*="height: 470px"]{height:390px !important}
+.jsa-hero div[style*="height: 440px"]{height:370px !important}
+.jsa-hero div[style*="height: 300px"]{height:250px !important}
+.jsa-hero div[style*="top: 110px"]{top:95px !important}
+}
 .toolkit-hero{display:flex;align-items:center;gap:36px}
 .toolkit-hero-text{flex:1 1 auto;min-width:0}
 .banner-image{flex:0 0 440px;margin:0;filter:drop-shadow(0 8px 10px rgba(19,50,91,0.25))}
@@ -132,7 +149,7 @@ a{color:#13325B}a:hover{color:#B2472F}
     </nav>
   </header>
 
-  <section style="position: relative; padding: 16px 0 40px">
+  <section class="jsa-hero" style="position: relative; padding: 16px 0 40px">
     <div aria-hidden="true" class="paper-banner" style="inset: 0 0 16px 0"></div>
     <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 56px 24px 52px; color: #13325B">
       <div class="toolkit-hero">
