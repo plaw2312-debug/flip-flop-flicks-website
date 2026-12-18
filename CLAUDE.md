@@ -19,6 +19,7 @@ A plain static website for Max and Jacquie's YouTube channel, Flip Flop Flicks
 | videos.html | Videos |
 | travel.html | Travel blogs (blog-*.html are the posts) |
 | travel-tips.html | Travel tips (tips-*.html are the articles) |
+| free-guides.html | Free guides: printables, sent by the Kit sign-up (yellow "Free guides" button in the header, link in the footer) |
 | travel-resources.html | Travel toolkit: every booking site we use, by category, with affiliate links |
 | where-we-stay.html | Where we stay (stay-*.html are the reviews) |
 | food.html | Food |
@@ -55,7 +56,8 @@ videos.html and travel.html; do not remove it.
   Marker for stamps.
 - Email sign-up: the Kit form "Greece trip planner sign-up" is embedded with
   `<script async data-uid="e681643c9e" ...>` just above the footer on the home
-  page, travel-tips.html, travel-resources.html and every blog-*/tips-* page.
+  page, travel-tips.html, travel-resources.html, free-guides.html (inside the
+  planner card) and every blog-*/tips-* page.
   On tips-trip-planner.html it sits under the wish-list download, before
   "8 weeks out", instead.
   Use it once per page only. New blog posts get it by copying blog-nafplio.html.
