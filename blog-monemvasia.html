@@ -16,6 +16,25 @@ gtag('set', 'url_passthrough', true);
 gtag('js', new Date());
 gtag('config', 'G-4BHWQ7PWK7');
 </script>
+<!-- Analytics goals: counts Kit sign-ups (sign_up) and clicks to booking partners (affiliate_click) -->
+<script>
+(function(){
+  var P={'getyourguide.com':'GetYourGuide','discovercars.com':'Discover Cars','booking.com':'Booking.com','viator.com':'Viator','expedia.':'Expedia','trip.com':'Trip.com','ferryhopper.com':'Ferryhopper','stay22.com':'Stay22','amazon.':'Amazon','amzn.':'Amazon','insureandgo.com':'InsureandGo','cover4rentals.com':'Cover4Rentals','allcleartravel.co.uk':'AllClear','awin1.com':'Awin','prf.hn':'Partnerize'};
+  function send(n,p){ if(typeof gtag==='function'){ gtag('event',n,p); } }
+  function onClick(e){
+    var a=e.target&&e.target.closest?e.target.closest('a[href]'):null; if(!a){ return; }
+    var h=a.hostname||'';
+    for(var k in P){ if(h.indexOf(k)>-1){ send('affiliate_click',{partner:P[k],link_url:a.href.split('?')[0]}); return; } }
+  }
+  document.addEventListener('click',onClick,true);
+  document.addEventListener('auxclick',onClick,true);
+  document.addEventListener('submit',function(e){
+    var f=e.target; if(!f||!f.classList||!f.classList.contains('formkit-form')){ return; }
+    var em=f.querySelector('input[type=email],input[name=email_address]');
+    if(!em||em.checkValidity()){ send('sign_up',{method:'Kit',form_name:'Greece trip planner'}); }
+  },true);
+})();
+</script>
 <meta charset="utf-8">
 <title>Just Stay Away – Monemvasia, Peloponnese</title>
 <link rel="canonical" href="https://juststayaway.com/blog-monemvasia.html">
