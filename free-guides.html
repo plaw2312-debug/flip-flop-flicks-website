@@ -104,19 +104,28 @@ nav[aria-label="Main"]>div>a:active{background-color:#FFF8EA;box-shadow:0 0 0 8p
 .jsa-tiles>a:hover svg,.jsa-tiles>a:focus-visible svg{stroke:#0096C8}
 .jsa-tiles>a:active{background-color:#FFF8EA;box-shadow:0 0 18px 6px rgba(255,248,234,.95)}
 nav[aria-label="Main"]>div>a.jsa-guides:hover,nav[aria-label="Main"]>div>a.jsa-guides:focus-visible{color:#13325B !important;background-color:#FFD95E !important}
-/* Kit sign-up form: more compact than Kit's default */
-.formkit-form[data-uid="e681643c9e"]{border:0 !important;box-shadow:none !important;margin:0 auto !important}
-.formkit-form[data-uid="e681643c9e"]>div{padding:10px 12px 6px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-header{margin:0 0 6px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-header h2{font-size:22px !important;line-height:1.2 !important;margin:0 !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-subheader{margin:0 0 4px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-subheader p{font-size:15px !important;line-height:1.45 !important;margin:0 !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-fields{margin:10px -5px 0 !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-field,.formkit-form[data-uid="e681643c9e"] .formkit-submit{margin:0 5px 8px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-input{padding:9px 12px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-submit>span{padding:9px 20px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-guarantee{margin:2px 0 4px !important;font-size:12px !important}
-.formkit-form[data-uid="e681643c9e"] .formkit-powered-by-convertkit-container{margin:2px 0 0 !important;transform:scale(.8)}
+/* Free guide cards: compact, several to a row */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px;align-items:stretch}
+.guide-card{background:#FFFFFF;border-radius:8px;box-shadow:0 8px 22px rgba(19,50,91,0.16);overflow:hidden;display:flex;flex-direction:column}
+.guide-cover{display:block;width:100%;height:210px;object-fit:contain;background:#EFE6D4;padding:14px 0}
+.guide-body{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.guide-tag{margin:0;font-family:'Caveat',cursive;font-weight:700;font-size:21px;line-height:1.2;color:#B2472F}
+.guide-title{margin:2px 0 8px;font-family:'Permanent Marker',cursive;font-weight:400;font-size:22px;line-height:1.15;color:#13325B}
+.guide-desc{flex:1;margin:0 0 12px;font-size:15px;line-height:1.5;color:#2E3E57}
+.guide-signup{border:2px dashed #13325B;border-radius:8px;padding:8px 8px 2px}
+.guide-signup-label{margin:0;text-align:center;font-family:'Caveat',cursive;font-weight:700;font-size:21px;color:#B2472F}
+.guide-more{margin:10px 0 0;font-size:14px;line-height:1.5;color:#2E3E57}
+.guide-soon{background:rgba(255,255,255,0.45);border:2px dashed rgba(19,50,91,0.35);box-shadow:none;padding:28px 20px;text-align:center;justify-content:center;min-height:200px}
+/* Kit sign-up forms inside a card: Kit's own heading and intro are hidden (the card already says it), the rest made compact */
+.guide-signup .formkit-form{border:0 !important;box-shadow:none !important;margin:0 auto !important;max-width:none !important}
+.guide-signup .formkit-form>div{padding:4px 2px 2px !important}
+.guide-signup .formkit-header,.guide-signup .formkit-subheader{display:none !important}
+.guide-signup .formkit-fields{margin:6px -4px 0 !important}
+.guide-signup .formkit-field,.guide-signup .formkit-submit{margin:0 4px 6px !important}
+.guide-signup .formkit-input{padding:8px 10px !important;font-size:15px !important}
+.guide-signup .formkit-submit>span{padding:8px 14px !important;font-size:15px !important}
+.guide-signup .formkit-guarantee{margin:0 0 2px !important;font-size:11px !important}
+.guide-signup .formkit-powered-by-convertkit-container{margin:0 !important;transform:scale(.75)}
 </style>
 </head>
 <body>
@@ -150,36 +159,45 @@ nav[aria-label="Main"]>div>a.jsa-guides:hover,nav[aria-label="Main"]>div>a.jsa-g
     </div>
   </section>
 
-  <!-- Free guides: each guide is a card. Kit sign-up appears once on this page, inside the first card. -->
-  <section style="max-width: 1100px; margin: 0 auto; padding: 40px 24px 24px">
-    <div style="display: flex; flex-wrap: wrap; gap: 32px 44px; align-items: center; background: #FFFFFF; border-radius: 8px; padding: 32px 28px; box-shadow: 0 8px 22px rgba(19,50,91,0.16)">
-      <div style="flex: 1 1 300px; max-width: 400px; margin: 0 auto">
-        <img src="images/free-guide-greece-trip-planner.webp" alt="Pages from the free Greece trip planner: wish list, booking log and day-by-day plan" width="674" height="760" loading="lazy" style="display: block; width: 100%; height: auto">
-      </div>
-      <div style="flex: 1 1 380px; min-width: 0">
-        <p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px; color: #B2472F">free printable · 4 pages</p>
-        <h2 style="margin: 0 0 12px; font-family: 'Permanent Marker', cursive; font-weight: 400; font-size: 32px; line-height: 1.1">COUNTDOWN TO GREECE: TRIP PLANNER</h2>
-        <p style="margin: 0 0 12px; font-size: 16px; line-height: 1.55; color: #2E3E57">Everything we jot down before a Greek road trip, on four A4 pages you can print and fill in:</p>
-        <ul style="margin: 0 0 18px; padding-left: 20px; font-size: 16px; line-height: 1.6; color: #2E3E57">
-          <li><strong>My Greece wish list:</strong> places, food and experiences, plus five things to do today</li>
-          <li><strong>My booking log:</strong> every reference number in one place, and Greek emergency numbers</li>
-          <li><strong>My day-by-day plan:</strong> two weeks on one page, with a Plan B for each day</li>
-          <li><strong>My packing list:</strong> one column per person or per case</li>
-        </ul>
-        <div style="border: 3px dashed #13325B; border-radius: 8px; padding: 16px 14px 8px">
-          <p style="margin: 0 0 2px; text-align: center; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px; color: #B2472F">get it in your inbox</p>
-          <p style="margin: 0 0 4px; text-align: center; font-size: 15px; line-height: 1.5; color: #13325B">from Max and Jacquie at <strong>Flip Flop Flicks</strong> on YouTube</p>
-          <script async data-uid="e681643c9e" src="https://flipflopflicks.kit.com/e681643c9e/index.js"></script>
-          <p style="margin: 4px 0 6px; text-align: center; font-size: 14px; line-height: 1.5; color: #2E3E57">If the form doesn't send, click <strong>Accept All</strong> on the cookie box in the lower left of your screen, then try again.</p>
-        </div>
-        <p style="margin: 14px 0 0; font-size: 15px; line-height: 1.5; color: #2E3E57">Want to see how we use it? Read our <a href="tips-trip-planner.html" style="font-weight: 700">week-by-week trip planner</a>.</p>
-      </div>
-    </div>
+  <!-- Free guides: one compact card per guide, in a grid. Each guide has its own Kit form (planner: e681643c9e, 7 Places in 7 Days: c0c242777e). -->
+  <section style="max-width: 1100px; margin: 0 auto; padding: 40px 24px 16px">
+    <div class="guide-grid">
 
-    <div style="margin-top: 32px; text-align: center; background: rgba(255,255,255,0.45); border: 2px dashed rgba(19,50,91,0.35); border-radius: 8px; padding: 24px 20px">
-      <p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 28px; color: #13325B">more guides on the way</p>
-      <p style="margin: 4px 0 0; font-size: 16px; line-height: 1.55; color: #13325B">Sign up above and you'll be first to hear when we add the next one.</p>
+      <article class="guide-card">
+        <img class="guide-cover" src="images/free-guide-greece-trip-planner.webp" alt="Pages from the free Greece trip planner: wish list, booking log and day-by-day plan" width="674" height="760" loading="lazy">
+        <div class="guide-body">
+          <p class="guide-tag">free printable · 4 pages</p>
+          <h2 class="guide-title">COUNTDOWN TO GREECE: TRIP PLANNER</h2>
+          <p class="guide-desc">A wish list, a booking log with Greek emergency numbers, a two-week day-by-day plan and a packing list, on four A4 pages to print and fill in.</p>
+          <div class="guide-signup">
+            <p class="guide-signup-label">get it in your inbox</p>
+            <script async data-uid="e681643c9e" src="https://flipflopflicks.kit.com/e681643c9e/index.js"></script>
+          </div>
+          <p class="guide-more">See how we use it in our <a href="tips-trip-planner.html" style="font-weight: 700">week-by-week trip planner</a>.</p>
+        </div>
+      </article>
+
+      <article class="guide-card">
+        <img class="guide-cover" src="images/free-guide-7-places-7-days.webp" alt="Cover of the free guide 7 Places in 7 Days, No Resorts, with Nafplio harbour" width="560" height="793" loading="lazy">
+        <div class="guide-body">
+          <p class="guide-tag">free guide · 13 pages · part 1 of 3</p>
+          <h2 class="guide-title">7 PLACES IN 7 DAYS, NO RESORTS</h2>
+          <p class="guide-desc">Our Argolis road trip, day by day: from Athens airport to Nafplio, Mycenae, Epidaurus, Ermioni, Hydra and Poros, with drive times, where we stayed and what it all cost.</p>
+          <div class="guide-signup">
+            <p class="guide-signup-label">get it in your inbox</p>
+            <script async data-uid="c0c242777e" src="https://flipflopflicks.kit.com/c0c242777e/index.js"></script>
+          </div>
+          <p class="guide-more">Read the full stories in our <a href="blog-nafplio.html" style="font-weight: 700">Nafplio</a> and <a href="blog-ermioni.html" style="font-weight: 700">Ermioni</a> blogs.</p>
+        </div>
+      </article>
+
+      <div class="guide-card guide-soon">
+        <p style="margin: 0; font-family: 'Caveat', cursive; font-weight: 700; font-size: 26px; color: #13325B">more guides on the way</p>
+        <p style="margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: #13325B">Sign up for any guide and you'll be first to hear when we add the next one.</p>
+      </div>
+
     </div>
+    <p style="margin: 18px 0 0; text-align: center; font-size: 14px; line-height: 1.5; color: #13325B">If a form doesn't send, click <strong>Accept All</strong> on the cookie box in the lower left of your screen, then try again.</p>
   </section>
 
   <section style="max-width: 760px; margin: 0 auto; padding: 16px 24px 64px">
