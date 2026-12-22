@@ -47,6 +47,9 @@ videos.html and travel.html; do not remove it.
 - Square-bracket text such as `[Dish and place]` is a placeholder waiting for
   real words.
 - New blog posts: copy blog-nafplio.html, then add a card for it on travel.html.
+- Every blog-*.html has a "Book your stay" box (`<aside class="stay-box">`) just before the first
+  heading after Quick answers, with Booking.com links (Stay22 turns them into commission links).
+  When copying blog-nafplio.html for a new post, change the box's place, hotel and links.
 
 ## Look and feel
 
